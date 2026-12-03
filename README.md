@@ -839,6 +839,7 @@ thit repository consist all my leetcode submissions
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1609-even-odd-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1609-even-odd-tree) |
 ## Knapsack Problem
 |  |
@@ -897,6 +898,7 @@ thit repository consist all my leetcode submissions
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1325-delete-leaves-with-a-given-value) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Binary Tree
@@ -978,4 +980,16 @@ thit repository consist all my leetcode submissions
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1201-ugly-number-iii) |
+## Graph Theory
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Topological Sort
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
