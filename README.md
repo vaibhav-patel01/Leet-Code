@@ -179,6 +179,7 @@ thit repository consist all my leetcode submissions
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2486-append-characters-to-string-to-make-subsequence) |
+| [3884-first-matching-character-from-both-ends](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
 | ------- |
@@ -315,6 +316,7 @@ thit repository consist all my leetcode submissions
 | [3331-find-subtree-sizes-after-changes](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3884-first-matching-character-from-both-ends) |
 | [3941-password-strength](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3941-password-strength) |
 ## Linked List
 |  |
