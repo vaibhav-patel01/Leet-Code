@@ -106,6 +106,7 @@ thit repository consist all my leetcode submissions
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2097-valid-arrangement-of-pairs](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2097-valid-arrangement-of-pairs) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2187-minimum-time-to-complete-trips](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2187-minimum-time-to-complete-trips) |
@@ -908,6 +909,7 @@ thit repository consist all my leetcode submissions
 | [1202-smallest-string-with-swaps](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1325-delete-leaves-with-a-given-value) |
+| [2097-valid-arrangement-of-pairs](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Binary Tree
 |  |
@@ -992,6 +994,7 @@ thit repository consist all my leetcode submissions
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2097-valid-arrangement-of-pairs](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2097-valid-arrangement-of-pairs) |
 ## Topological Sort
 |  |
 | ------- |
@@ -1000,4 +1003,16 @@ thit repository consist all my leetcode submissions
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
