@@ -306,6 +306,7 @@ thit repository consist all my leetcode submissions
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2390-removing-stars-from-a-string](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2390-removing-stars-from-a-string) |
@@ -497,6 +498,7 @@ thit repository consist all my leetcode submissions
 | [1838-frequency-of-the-most-frequent-element](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2486-append-characters-to-string-to-make-subsequence) |
@@ -679,6 +681,7 @@ thit repository consist all my leetcode submissions
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3665-twisted-mirror-path-count](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3693-climbing-stairs-ii) |
 ## Counting Sort
