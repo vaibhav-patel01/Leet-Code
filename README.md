@@ -113,6 +113,7 @@ thit repository consist all my leetcode submissions
 | [2187-minimum-time-to-complete-trips](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2187-minimum-time-to-complete-trips) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2256-minimum-average-difference](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2301-match-substring-after-replacement) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
@@ -313,6 +314,7 @@ thit repository consist all my leetcode submissions
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2301-match-substring-after-replacement) |
 | [2390-removing-stars-from-a-string](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2390-removing-stars-from-a-string) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 | [2409-count-days-spent-together](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2409-count-days-spent-together) |
@@ -406,6 +408,7 @@ thit repository consist all my leetcode submissions
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2301-match-substring-after-replacement](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2301-match-substring-after-replacement) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2747-count-zero-request-servers](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2747-count-zero-request-servers) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -547,6 +550,7 @@ thit repository consist all my leetcode submissions
 |  |
 | ------- |
 | [0686-repeated-string-match](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0686-repeated-string-match) |
+| [2301-match-substring-after-replacement](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2301-match-substring-after-replacement) |
 ## Sliding Window
 |  |
 | ------- |
