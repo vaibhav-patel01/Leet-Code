@@ -185,6 +185,7 @@ thit repository consist all my leetcode submissions
 | [2149-rearrange-array-elements-by-sign](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [3884-first-matching-character-from-both-ends](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
@@ -329,6 +330,7 @@ thit repository consist all my leetcode submissions
 | [3863-minimum-operations-to-sort-a-string](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3884-first-matching-character-from-both-ends) |
 | [3941-password-strength](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3941-password-strength) |
+| [3983-subsequence-after-one-replacement](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3983-subsequence-after-one-replacement) |
 ## Linked List
 |  |
 | ------- |
