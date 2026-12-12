@@ -863,6 +863,7 @@ thit repository consist all my leetcode submissions
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0199-binary-tree-right-side-view](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0199-binary-tree-right-side-view) |
 | [0279-perfect-squares](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0279-perfect-squares) |
+| [0623-add-one-row-to-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0623-add-one-row-to-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0662-maximum-width-of-binary-tree) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
@@ -898,6 +899,7 @@ thit repository consist all my leetcode submissions
 | [0199-binary-tree-right-side-view](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0199-binary-tree-right-side-view) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0450-delete-node-in-a-bst](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0450-delete-node-in-a-bst) |
+| [0623-add-one-row-to-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0623-add-one-row-to-tree) |
 | [0652-find-duplicate-subtrees](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0652-find-duplicate-subtrees) |
 | [0662-maximum-width-of-binary-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0662-maximum-width-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0700-search-in-a-binary-search-tree) |
@@ -921,6 +923,7 @@ thit repository consist all my leetcode submissions
 | [0145-binary-tree-postorder-traversal](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0199-binary-tree-right-side-view) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0623-add-one-row-to-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0623-add-one-row-to-tree) |
 | [0652-find-duplicate-subtrees](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0652-find-duplicate-subtrees) |
 | [0662-maximum-width-of-binary-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0662-maximum-width-of-binary-tree) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
@@ -951,6 +954,7 @@ thit repository consist all my leetcode submissions
 | [0199-binary-tree-right-side-view](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0199-binary-tree-right-side-view) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0450-delete-node-in-a-bst](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0450-delete-node-in-a-bst) |
+| [0623-add-one-row-to-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0623-add-one-row-to-tree) |
 | [0652-find-duplicate-subtrees](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0652-find-duplicate-subtrees) |
 | [0662-maximum-width-of-binary-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0662-maximum-width-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0700-search-in-a-binary-search-tree) |
