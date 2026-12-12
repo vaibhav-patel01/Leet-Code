@@ -68,6 +68,7 @@ thit repository consist all my leetcode submissions
 | [0735-asteroid-collision](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0739-daily-temperatures) |
 | [0835-image-overlap](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0835-image-overlap) |
+| [0861-score-after-flipping-matrix](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0861-score-after-flipping-matrix) |
 | [0875-koko-eating-bananas](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0877-stone-game) |
 | [0881-boats-to-save-people](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0881-boats-to-save-people) |
@@ -502,6 +503,7 @@ thit repository consist all my leetcode submissions
 | [0646-maximum-length-of-pair-chain](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0646-maximum-length-of-pair-chain) |
 | [0678-valid-parenthesis-string](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0678-valid-parenthesis-string) |
 | [0767-reorganize-string](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0767-reorganize-string) |
+| [0861-score-after-flipping-matrix](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0861-score-after-flipping-matrix) |
 | [0881-boats-to-save-people](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0881-boats-to-save-people) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1262-greatest-sum-divisible-by-three](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1262-greatest-sum-divisible-by-three) |
@@ -734,6 +736,7 @@ thit repository consist all my leetcode submissions
 | [0231-power-of-two](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0231-power-of-two) |
 | [0260-single-number-iii](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0260-single-number-iii) |
 | [0338-counting-bits](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0338-counting-bits) |
+| [0861-score-after-flipping-matrix](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0861-score-after-flipping-matrix) |
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1239-maximum-length-of-a-concatenated-string-with-unique-characters) |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
 | [1386-cinema-seat-allocation](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1386-cinema-seat-allocation) |
@@ -799,6 +802,7 @@ thit repository consist all my leetcode submissions
 |  |
 | ------- |
 | [0835-image-overlap](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0835-image-overlap) |
+| [0861-score-after-flipping-matrix](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0861-score-after-flipping-matrix) |
 | [3665-twisted-mirror-path-count](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3665-twisted-mirror-path-count) |
 ## Memoization
 |  |
