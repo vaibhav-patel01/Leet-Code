@@ -747,6 +747,7 @@ thit repository consist all my leetcode submissions
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0128-longest-consecutive-sequence) |
+| [0547-number-of-provinces](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0547-number-of-provinces) |
 | [1202-smallest-string-with-swaps](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1202-smallest-string-with-swaps) |
 ## Trie
 |  |
@@ -869,6 +870,7 @@ thit repository consist all my leetcode submissions
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0199-binary-tree-right-side-view](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0199-binary-tree-right-side-view) |
 | [0279-perfect-squares](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0279-perfect-squares) |
+| [0547-number-of-provinces](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0547-number-of-provinces) |
 | [0623-add-one-row-to-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0623-add-one-row-to-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0662-maximum-width-of-binary-tree) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
@@ -930,6 +932,7 @@ thit repository consist all my leetcode submissions
 | [0145-binary-tree-postorder-traversal](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0199-binary-tree-right-side-view) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0547-number-of-provinces](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0547-number-of-provinces) |
 | [0623-add-one-row-to-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0623-add-one-row-to-tree) |
 | [0652-find-duplicate-subtrees](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0652-find-duplicate-subtrees) |
 | [0662-maximum-width-of-binary-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0662-maximum-width-of-binary-tree) |
@@ -1025,6 +1028,7 @@ thit repository consist all my leetcode submissions
 ## Graph Theory
 |  |
 | ------- |
+| [0547-number-of-provinces](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0547-number-of-provinces) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2097-valid-arrangement-of-pairs](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2097-valid-arrangement-of-pairs) |
 ## Topological Sort
