@@ -750,6 +750,7 @@ thit repository consist all my leetcode submissions
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0128-longest-consecutive-sequence) |
 | [0547-number-of-provinces](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0785-is-graph-bipartite) |
 | [1202-smallest-string-with-swaps](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1202-smallest-string-with-swaps) |
 ## Trie
 |  |
@@ -878,6 +879,7 @@ thit repository consist all my leetcode submissions
 | [0547-number-of-provinces](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0547-number-of-provinces) |
 | [0623-add-one-row-to-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0623-add-one-row-to-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0662-maximum-width-of-binary-tree) |
+| [0785-is-graph-bipartite](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0785-is-graph-bipartite) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1202-smallest-string-with-swaps) |
@@ -943,6 +945,7 @@ thit repository consist all my leetcode submissions
 | [0623-add-one-row-to-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0623-add-one-row-to-tree) |
 | [0652-find-duplicate-subtrees](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0652-find-duplicate-subtrees) |
 | [0662-maximum-width-of-binary-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0662-maximum-width-of-binary-tree) |
+| [0785-is-graph-bipartite](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0785-is-graph-bipartite) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [1028-recover-a-tree-from-preorder-traversal](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1028-recover-a-tree-from-preorder-traversal) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
@@ -1038,6 +1041,7 @@ thit repository consist all my leetcode submissions
 | [0207-course-schedule](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0785-is-graph-bipartite) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2097-valid-arrangement-of-pairs](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2097-valid-arrangement-of-pairs) |
 ## Topological Sort
@@ -1063,4 +1067,12 @@ thit repository consist all my leetcode submissions
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2097-valid-arrangement-of-pairs) |
+## Graph Coloring
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0785-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->
