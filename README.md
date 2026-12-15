@@ -106,6 +106,7 @@ thit repository consist all my leetcode submissions
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2091-removing-minimum-and-maximum-from-array) |
@@ -808,6 +809,7 @@ thit repository consist all my leetcode submissions
 | ------- |
 | [0835-image-overlap](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0835-image-overlap) |
 | [0861-score-after-flipping-matrix](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0861-score-after-flipping-matrix) |
+| [1992-find-all-groups-of-farmland](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3665-twisted-mirror-path-count](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3665-twisted-mirror-path-count) |
 ## Memoization
@@ -885,6 +887,7 @@ thit repository consist all my leetcode submissions
 | [1202-smallest-string-with-swaps](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1609-even-odd-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1609-even-odd-tree) |
+| [1992-find-all-groups-of-farmland](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1992-find-all-groups-of-farmland) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -952,6 +955,7 @@ thit repository consist all my leetcode submissions
 | [1202-smallest-string-with-swaps](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1325-delete-leaves-with-a-given-value) |
+| [1992-find-all-groups-of-farmland](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Binary Tree
