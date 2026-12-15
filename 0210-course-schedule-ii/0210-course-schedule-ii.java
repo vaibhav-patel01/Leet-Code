@@ -14,6 +14,7 @@ class Solution {
         }
         Deque<Integer> queue = new ArrayDeque<>();
         // put the nodes with ingree 0 in queue
+        // this loop helps in case of disconnected graph 
         for (int i = 0; i< n;i++){
             if(inDegree[i] == 0 ){
                 queue.add(i); 
