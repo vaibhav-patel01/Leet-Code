@@ -64,6 +64,7 @@ thit repository consist all my leetcode submissions
 | [0643-maximum-average-subarray-i](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0643-maximum-average-subarray-i) |
 | [0646-maximum-length-of-pair-chain](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0646-maximum-length-of-pair-chain) |
 | [0692-top-k-frequent-words](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0692-top-k-frequent-words) |
+| [0695-max-area-of-island](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0695-max-area-of-island) |
 | [0713-subarray-product-less-than-k](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0724-find-pivot-index) |
 | [0735-asteroid-collision](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0735-asteroid-collision) |
@@ -755,6 +756,7 @@ thit repository consist all my leetcode submissions
 | [0128-longest-consecutive-sequence](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0695-max-area-of-island) |
 | [0785-is-graph-bipartite](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0785-is-graph-bipartite) |
 | [1202-smallest-string-with-swaps](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1202-smallest-string-with-swaps) |
 ## Trie
@@ -812,6 +814,7 @@ thit repository consist all my leetcode submissions
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0200-number-of-islands) |
+| [0695-max-area-of-island](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0695-max-area-of-island) |
 | [0835-image-overlap](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0835-image-overlap) |
 | [0861-score-after-flipping-matrix](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0861-score-after-flipping-matrix) |
 | [1992-find-all-groups-of-farmland](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1992-find-all-groups-of-farmland) |
@@ -887,6 +890,7 @@ thit repository consist all my leetcode submissions
 | [0547-number-of-provinces](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0547-number-of-provinces) |
 | [0623-add-one-row-to-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0623-add-one-row-to-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0662-maximum-width-of-binary-tree) |
+| [0695-max-area-of-island](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0695-max-area-of-island) |
 | [0785-is-graph-bipartite](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0785-is-graph-bipartite) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
@@ -955,6 +959,7 @@ thit repository consist all my leetcode submissions
 | [0623-add-one-row-to-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0623-add-one-row-to-tree) |
 | [0652-find-duplicate-subtrees](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0652-find-duplicate-subtrees) |
 | [0662-maximum-width-of-binary-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0662-maximum-width-of-binary-tree) |
+| [0695-max-area-of-island](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0695-max-area-of-island) |
 | [0785-is-graph-bipartite](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0785-is-graph-bipartite) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [1028-recover-a-tree-from-preorder-traversal](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1028-recover-a-tree-from-preorder-traversal) |
