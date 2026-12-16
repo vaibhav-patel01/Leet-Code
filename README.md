@@ -38,6 +38,7 @@ thit repository consist all my leetcode submissions
 | [0179-largest-number](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0179-largest-number) |
 | [0189-rotate-array](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0213-house-robber-ii) |
@@ -752,6 +753,7 @@ thit repository consist all my leetcode submissions
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0128-longest-consecutive-sequence) |
+| [0200-number-of-islands](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0785-is-graph-bipartite) |
 | [1202-smallest-string-with-swaps](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1202-smallest-string-with-swaps) |
@@ -809,6 +811,7 @@ thit repository consist all my leetcode submissions
 ## Matrix
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0200-number-of-islands) |
 | [0835-image-overlap](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0835-image-overlap) |
 | [0861-score-after-flipping-matrix](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0861-score-after-flipping-matrix) |
 | [1992-find-all-groups-of-farmland](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1992-find-all-groups-of-farmland) |
@@ -877,6 +880,7 @@ thit repository consist all my leetcode submissions
 | [0104-maximum-depth-of-binary-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0199-binary-tree-right-side-view](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0210-course-schedule-ii) |
 | [0279-perfect-squares](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0279-perfect-squares) |
@@ -943,6 +947,7 @@ thit repository consist all my leetcode submissions
 | [0144-binary-tree-preorder-traversal](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0210-course-schedule-ii) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
