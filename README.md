@@ -79,6 +79,7 @@ thit repository consist all my leetcode submissions
 | [0973-k-closest-points-to-origin](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0973-k-closest-points-to-origin) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0986-interval-list-intersections](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0986-interval-list-intersections) |
+| [0990-satisfiability-of-equality-equations](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0990-satisfiability-of-equality-equations) |
 | [0994-rotting-oranges](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1004-max-consecutive-ones-iii) |
 | [1048-longest-string-chain](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1048-longest-string-chain) |
@@ -308,6 +309,7 @@ thit repository consist all my leetcode submissions
 | [0791-custom-sort-string](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0791-custom-sort-string) |
 | [0856-score-of-parentheses](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [0990-satisfiability-of-equality-equations](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0990-satisfiability-of-equality-equations) |
 | [1028-recover-a-tree-from-preorder-traversal](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1028-recover-a-tree-from-preorder-traversal) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1048-longest-string-chain](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1048-longest-string-chain) |
@@ -766,6 +768,7 @@ thit repository consist all my leetcode submissions
 | [0547-number-of-provinces](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0695-max-area-of-island) |
 | [0785-is-graph-bipartite](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0785-is-graph-bipartite) |
+| [0990-satisfiability-of-equality-equations](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0990-satisfiability-of-equality-equations) |
 | [1202-smallest-string-with-swaps](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1202-smallest-string-with-swaps) |
 ## Trie
 |  |
@@ -1069,6 +1072,7 @@ thit repository consist all my leetcode submissions
 | [0210-course-schedule-ii](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0785-is-graph-bipartite) |
+| [0990-satisfiability-of-equality-equations](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0990-satisfiability-of-equality-equations) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2097-valid-arrangement-of-pairs](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2097-valid-arrangement-of-pairs) |
 ## Topological Sort
