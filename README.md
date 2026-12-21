@@ -772,6 +772,7 @@ thit repository consist all my leetcode submissions
 | [0785-is-graph-bipartite](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0785-is-graph-bipartite) |
 | [0990-satisfiability-of-equality-equations](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0990-satisfiability-of-equality-equations) |
 | [1202-smallest-string-with-swaps](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1202-smallest-string-with-swaps) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 ## Trie
 |  |
@@ -913,6 +914,7 @@ thit repository consist all my leetcode submissions
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1609-even-odd-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1609-even-odd-tree) |
 | [1992-find-all-groups-of-farmland](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1992-find-all-groups-of-farmland) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
@@ -984,6 +986,7 @@ thit repository consist all my leetcode submissions
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1325-delete-leaves-with-a-given-value) |
 | [1992-find-all-groups-of-farmland](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2097-valid-arrangement-of-pairs) |
@@ -1079,6 +1082,7 @@ thit repository consist all my leetcode submissions
 | [0785-is-graph-bipartite](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0785-is-graph-bipartite) |
 | [0990-satisfiability-of-equality-equations](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0990-satisfiability-of-equality-equations) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [2097-valid-arrangement-of-pairs](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2097-valid-arrangement-of-pairs) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 ## Topological Sort
