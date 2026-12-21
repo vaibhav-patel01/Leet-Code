@@ -772,6 +772,7 @@ thit repository consist all my leetcode submissions
 | [0785-is-graph-bipartite](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0785-is-graph-bipartite) |
 | [0990-satisfiability-of-equality-equations](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0990-satisfiability-of-equality-equations) |
 | [1202-smallest-string-with-swaps](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1202-smallest-string-with-swaps) |
+| [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 ## Trie
 |  |
 | ------- |
@@ -914,6 +915,7 @@ thit repository consist all my leetcode submissions
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1609-even-odd-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1609-even-odd-tree) |
 | [1992-find-all-groups-of-farmland](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1992-find-all-groups-of-farmland) |
+| [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -985,6 +987,7 @@ thit repository consist all my leetcode submissions
 | [1325-delete-leaves-with-a-given-value](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1325-delete-leaves-with-a-given-value) |
 | [1992-find-all-groups-of-farmland](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2097-valid-arrangement-of-pairs) |
+| [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Binary Tree
 |  |
@@ -1077,6 +1080,7 @@ thit repository consist all my leetcode submissions
 | [0990-satisfiability-of-equality-equations](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0990-satisfiability-of-equality-equations) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2097-valid-arrangement-of-pairs](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2097-valid-arrangement-of-pairs) |
+| [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 ## Topological Sort
 |  |
 | ------- |
