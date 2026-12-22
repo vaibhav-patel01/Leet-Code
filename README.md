@@ -249,6 +249,7 @@ thit repository consist all my leetcode submissions
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3169-count-days-without-meetings](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3169-count-days-without-meetings) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3517-smallest-palindromic-rearrangement-i) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3731-find-missing-elements) |
@@ -345,6 +346,7 @@ thit repository consist all my leetcode submissions
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3517-smallest-palindromic-rearrangement-i) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3884-first-matching-character-from-both-ends) |
@@ -441,6 +443,7 @@ thit repository consist all my leetcode submissions
 | [3331-find-subtree-sizes-after-changes](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3483-unique-3-digit-even-numbers) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3731-find-missing-elements) |
@@ -536,6 +539,7 @@ thit repository consist all my leetcode submissions
 | [2567-minimum-score-by-changing-two-elements](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -678,6 +682,7 @@ thit repository consist all my leetcode submissions
 | [0767-reorganize-string](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0767-reorganize-string) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Geometry
 |  |
 | ------- |
