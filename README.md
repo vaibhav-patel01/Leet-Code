@@ -463,6 +463,7 @@ thit repository consist all my leetcode submissions
 | [0204-count-primes](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0231-power-of-two) |
 | [0279-perfect-squares](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0279-perfect-squares) |
+| [0319-bulb-switcher](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0319-bulb-switcher) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0523-continuous-subarray-sum) |
@@ -1141,4 +1142,8 @@ thit repository consist all my leetcode submissions
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0743-network-delay-time) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
