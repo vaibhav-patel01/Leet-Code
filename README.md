@@ -653,6 +653,7 @@ thit repository consist all my leetcode submissions
 | [0347-top-k-frequent-elements](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0347-top-k-frequent-elements) |
 | [0621-task-scheduler](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0621-task-scheduler) |
 | [0692-top-k-frequent-words](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0692-top-k-frequent-words) |
+| [0743-network-delay-time](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0743-network-delay-time) |
 | [0767-reorganize-string](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0767-reorganize-string) |
 | [0973-k-closest-points-to-origin](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0973-k-closest-points-to-origin) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -920,6 +921,7 @@ thit repository consist all my leetcode submissions
 | [0623-add-one-row-to-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0623-add-one-row-to-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0662-maximum-width-of-binary-tree) |
 | [0695-max-area-of-island](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0695-max-area-of-island) |
+| [0743-network-delay-time](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0785-is-graph-bipartite) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0994-rotting-oranges](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0994-rotting-oranges) |
@@ -993,6 +995,7 @@ thit repository consist all my leetcode submissions
 | [0652-find-duplicate-subtrees](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0652-find-duplicate-subtrees) |
 | [0662-maximum-width-of-binary-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0662-maximum-width-of-binary-tree) |
 | [0695-max-area-of-island](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0695-max-area-of-island) |
+| [0743-network-delay-time](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0785-is-graph-bipartite) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [1028-recover-a-tree-from-preorder-traversal](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1028-recover-a-tree-from-preorder-traversal) |
@@ -1092,6 +1095,7 @@ thit repository consist all my leetcode submissions
 | [0207-course-schedule](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0547-number-of-provinces) |
+| [0743-network-delay-time](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0785-is-graph-bipartite) |
 | [0990-satisfiability-of-equality-equations](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0990-satisfiability-of-equality-equations) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -1129,4 +1133,12 @@ thit repository consist all my leetcode submissions
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0785-is-graph-bipartite) |
+## Shortest Path
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0743-network-delay-time) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
