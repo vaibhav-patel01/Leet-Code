@@ -1104,6 +1104,7 @@ thit repository consist all my leetcode submissions
 | [0990-satisfiability-of-equality-equations](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0990-satisfiability-of-equality-equations) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1319-number-of-operations-to-make-network-connected) |
+| [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 | [2097-valid-arrangement-of-pairs](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2097-valid-arrangement-of-pairs) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 ## Topological Sort
@@ -1117,6 +1118,7 @@ thit repository consist all my leetcode submissions
 | ------- |
 | [0207-course-schedule](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0207-course-schedule) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 ## Eulerian Circuit
 |  |
 | ------- |
