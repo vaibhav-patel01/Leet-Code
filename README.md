@@ -468,6 +468,7 @@ thit repository consist all my leetcode submissions
 | [0509-fibonacci-number](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0523-continuous-subarray-sum) |
 | [0628-maximum-product-of-three-numbers](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0877-stone-game) |
 | [0973-k-closest-points-to-origin](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0973-k-closest-points-to-origin) |
@@ -767,6 +768,7 @@ thit repository consist all my leetcode submissions
 | [0231-power-of-two](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0231-power-of-two) |
 | [0260-single-number-iii](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0260-single-number-iii) |
 | [0338-counting-bits](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0338-counting-bits) |
+| [0672-bulb-switcher-ii](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0672-bulb-switcher-ii) |
 | [0861-score-after-flipping-matrix](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0861-score-after-flipping-matrix) |
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1239-maximum-length-of-a-concatenated-string-with-unique-characters) |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
@@ -921,6 +923,7 @@ thit repository consist all my leetcode submissions
 | [0547-number-of-provinces](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0547-number-of-provinces) |
 | [0623-add-one-row-to-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0623-add-one-row-to-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0695-max-area-of-island) |
 | [0743-network-delay-time](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0785-is-graph-bipartite) |
@@ -996,6 +999,7 @@ thit repository consist all my leetcode submissions
 | [0623-add-one-row-to-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0623-add-one-row-to-tree) |
 | [0652-find-duplicate-subtrees](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0652-find-duplicate-subtrees) |
 | [0662-maximum-width-of-binary-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0695-max-area-of-island) |
 | [0743-network-delay-time](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0785-is-graph-bipartite) |
