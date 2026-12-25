@@ -119,6 +119,7 @@ thit repository consist all my leetcode submissions
 | [2097-valid-arrangement-of-pairs](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2097-valid-arrangement-of-pairs) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
 | [2104-sum-of-subarray-ranges](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2104-sum-of-subarray-ranges) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2187-minimum-time-to-complete-trips](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2187-minimum-time-to-complete-trips) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2215-find-the-difference-of-two-arrays) |
@@ -334,6 +335,7 @@ thit repository consist all my leetcode submissions
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2262-total-appeal-of-a-string](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2262-total-appeal-of-a-string) |
@@ -432,6 +434,7 @@ thit repository consist all my leetcode submissions
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2262-total-appeal-of-a-string](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2301-match-substring-after-replacement) |
@@ -1110,6 +1113,7 @@ thit repository consist all my leetcode submissions
 | [1319-number-of-operations-to-make-network-connected](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 | [2097-valid-arrangement-of-pairs](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2097-valid-arrangement-of-pairs) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 ## Topological Sort
 |  |
@@ -1117,12 +1121,14 @@ thit repository consist all my leetcode submissions
 | [0207-course-schedule](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0210-course-schedule-ii) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0207-course-schedule) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 ## Eulerian Circuit
 |  |
 | ------- |
