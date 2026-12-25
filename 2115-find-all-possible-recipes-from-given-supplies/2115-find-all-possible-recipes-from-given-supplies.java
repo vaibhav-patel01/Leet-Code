@@ -17,6 +17,8 @@ class Solution {
         //     }
         // }
         // return list; 
+
+        // topological sort; 
         List<String> list = new ArrayList<>();
         Map<String , Integer> indegree = new HashMap<>(); 
         Map<String, List<String> > adj = new HashMap<>(); 
