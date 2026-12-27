@@ -666,6 +666,7 @@ thit repository consist all my leetcode submissions
 | [0692-top-k-frequent-words](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0692-top-k-frequent-words) |
 | [0743-network-delay-time](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0743-network-delay-time) |
 | [0767-reorganize-string](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0767-reorganize-string) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0973-k-closest-points-to-origin](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0973-k-closest-points-to-origin) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
@@ -726,6 +727,7 @@ thit repository consist all my leetcode submissions
 | [0646-maximum-length-of-pair-chain](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0646-maximum-length-of-pair-chain) |
 | [0647-palindromic-substrings](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0647-palindromic-substrings) |
 | [0678-valid-parenthesis-string](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0678-valid-parenthesis-string) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0877-stone-game](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0877-stone-game) |
 | [1048-longest-string-chain](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1048-longest-string-chain) |
 | [1140-stone-game-ii](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1140-stone-game-ii) |
@@ -939,6 +941,7 @@ thit repository consist all my leetcode submissions
 | [0695-max-area-of-island](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0695-max-area-of-island) |
 | [0743-network-delay-time](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0841-keys-and-rooms](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0841-keys-and-rooms) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0994-rotting-oranges](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0994-rotting-oranges) |
@@ -1016,6 +1019,7 @@ thit repository consist all my leetcode submissions
 | [0695-max-area-of-island](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0695-max-area-of-island) |
 | [0743-network-delay-time](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0841-keys-and-rooms](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0841-keys-and-rooms) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [1028-recover-a-tree-from-preorder-traversal](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1028-recover-a-tree-from-preorder-traversal) |
@@ -1117,6 +1121,7 @@ thit repository consist all my leetcode submissions
 | [0547-number-of-provinces](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0547-number-of-provinces) |
 | [0743-network-delay-time](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0841-keys-and-rooms](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0841-keys-and-rooms) |
 | [0990-satisfiability-of-equality-equations](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0990-satisfiability-of-equality-equations) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -1163,6 +1168,7 @@ thit repository consist all my leetcode submissions
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0743-network-delay-time) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Dijkstra's Algorithm
 |  |
 | ------- |
