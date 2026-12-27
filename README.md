@@ -356,6 +356,7 @@ thit repository consist all my leetcode submissions
 | [3561-resulting-string-after-adjacent-removals](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3894-traffic-signal-color) |
 | [3941-password-strength](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3941-password-strength) |
 | [3983-subsequence-after-one-replacement](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3983-subsequence-after-one-replacement) |
 ## Linked List
@@ -499,6 +500,7 @@ thit repository consist all my leetcode submissions
 | [3871-count-commas-in-range-ii](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -761,6 +763,7 @@ thit repository consist all my leetcode submissions
 | [3360-stone-removal-game](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3894-traffic-signal-color) |
 ## Game Theory
 |  |
 | ------- |
