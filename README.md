@@ -145,6 +145,7 @@ thit repository consist all my leetcode submissions
 | [3411-maximum-subarray-with-equal-products](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3483-unique-3-digit-even-numbers) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -743,6 +744,7 @@ thit repository consist all my leetcode submissions
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2262-total-appeal-of-a-string](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2262-total-appeal-of-a-string) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3665-twisted-mirror-path-count](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3693-climbing-stairs-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -786,6 +788,7 @@ thit repository consist all my leetcode submissions
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1239-maximum-length-of-a-concatenated-string-with-unique-characters) |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
 | [1386-cinema-seat-allocation](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1386-cinema-seat-allocation) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 ## Union-Find
@@ -1130,6 +1133,7 @@ thit repository consist all my leetcode submissions
 | [2097-valid-arrangement-of-pairs](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2097-valid-arrangement-of-pairs) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Topological Sort
 |  |
 | ------- |
@@ -1137,6 +1141,7 @@ thit repository consist all my leetcode submissions
 | [0210-course-schedule-ii](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0210-course-schedule-ii) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vaibhav-patel01/Leet-Code/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/vaibhav-patel01/Leet-Code/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
@@ -1177,4 +1182,8 @@ thit repository consist all my leetcode submissions
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/vaibhav-patel01/Leet-Code/tree/master/0319-bulb-switcher) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/vaibhav-patel01/Leet-Code/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
